@@ -1,4 +1,5 @@
 # 🧬 NotebookLM - Biologia Celular
+Acesso: https://notebook.google.com/notebook/5b245b17-9f68-4536-bc51-018195a83334
 
 ## Sobre o Projeto
 
